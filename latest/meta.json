@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-05T03:09:13Z",
+  "tw": {
+    "asOf": "2026-12-04",
+    "nextTradingDay": "2026-12-07",
+    "holidayNote": "",
+    "upcomingHolidays": [
+      {
+        "date": "2026-12-25",
+        "name": "行憲紀念日"
+      },
+      {
+        "date": "2027-01-01",
+        "name": "中華民國開國紀念日"
+      }
+    ],
+    "index": {
+      "taiex": {
+        "date": "2026-12-04",
+        "close": 40963.46,
+        "change": -1079.63,
+        "changePct": -2.57
+      },
+      "tpex": {
+        "date": "2026-12-04",
+        "close": 317.9,
+        "change": -7.02,
+        "changePct": -2.16
+      }
+    }
+  },
+  "us": {
+    "asOf": "2026-12-04",
+    "nextTradingDay": "2026-12-07",
+    "holidayNote": "",
+    "upcomingHolidays": [
+      {
+        "date": "2026-12-24",
+        "name": "聖誕夜（提早收盤）",
+        "earlyClose": true
+      },
+      {
+        "date": "2026-12-25",
+        "name": "聖誕節"
+      },
+      {
+        "date": "2027-01-01",
+        "name": "元旦"
+      }
+    ],
+    "index": {
+      "spx": {
+        "date": "2026-12-04",
+        "close": 7297.07,
+        "change": -108.91,
+        "changePct": -1.47
+      },
+      "ndx": {
+        "date": "2026-12-04",
+        "close": 26895.39,
+        "change": -715.6,
+        "changePct": -2.59
+      },
+      "sox": {
+        "date": "2026-12-04",
+        "close": 9362.48,
+        "change": -639.81,
+        "changePct": -6.4
+      }
+    }
+  },
+  "fx": {
+    "USDTWD": 33.0155,
+    "date": "2026-12-05",
+    "source": "ExchangeRate-API（open.er-api.com）"
+  },
+  "news": {
+    "tw": [
+      {
+        "title": "周末精選｜台股明年高點挑戰5萬3~5萬7 各大法人展望及選股策略一次看",
+        "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQaG41UE5PLXVaLWpiMkt6ZEw0Mk5KUVEzaDJHclkzbUgtSTVtTVFMcWw1X25oTmhVSDZ3ZDVpYVhOR2RoTkRsd3ZncUZQdEVPLV81Rll5Y1pJM1loZUYyRk1CaEc2bEpwZXd6MksxRUtlTGVoa0pUOUFhY0E5UDQ0RzZwc21Wazl0NWltekRhSjR4SFZ5YnkzenNNcE9rOTktQl9BUXZkdUlsYlhrWFBHZ1NUY3Rzd2ctWEdHTE5hVENOQ3ZXQmlMWHBrOEt6Ty1vaW83VkZVWi1FY1Q2MUJURVdLbUFvWWNnMFdTWTY0VmlKZTVEYTFKZHRPZEY0cEgtaG9vSkJ1aHpDMlBaUU1tX1pFSzNXbFVYX0NEX1hCMnF6RkI0Q2RhblVvMkZqb25BcXZvTHZLZDkwbHBMTDE0MFAwTDJxYWw0VFA1bXZuZFp1WXdXZWRiWGpmYTZLRExPNEp2ZEhfUV9zTHNnWk4wNDFCRXRxT3YyRGJnNUNGU2hJeXFzX2JSR2FMN3l6RjlNVDU3UVY2X2t0eTFtWUFhMFdvbkRvR1lPeUE?oc=5",
+        "source": "Yahoo股市",
+        "pubDate": "2026-12-04T23:00:00Z"
+      },
+      {
+        "title": "台股大怒神免驚？杜金龍喊明年上看6萬點、年底先盯3大族群 親授新手「73配置法」",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tbGZGTmtmSWxuWlQ2cXM3Y3dSQ2ptc1dRYXl5eERMMkpDLXhKa1VqOFo3RkFfTWZPVTFIR3NtWHRrMXFWamdDMDNIYXUxTHNpWGtPMG56MGxOMlRlLU5r?oc=5",
+        "source": "工商時報",
+        "pubDate": "2026-12-04T23:41:00Z"
+      },
+      {
+        "title": "【12/4 台股收盤】費半大漲，台股為何反跌千點？",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjZlNKU2tqTHowUzdGTkoyVHl1TEFtWkVJeXVpTS14RDFaa3I0NDRRTXJqbU5mMHJyRWF1cEhfb0YxTXdNcnlPdFNBeGxNSVZMOXFDeFRiVjhXMy0wOXRraDQ0VVpwdw?oc=5",
+        "source": "口袋證券",
+        "pubDate": "2026-12-04T07:31:14Z"
+      },
+      {
+        "title": "台股盤前／輝達挫近8%費半崩6.4%！台積電盤後下跌12元 台股週一拼止跌",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95dmlJdC1zQ0kyMlJhREtTd1FKdjdER3hFWVpRdjJ6Uy14MG5ldk9NeFUxMjBLZVE2ZzVxeFVhMXc0OGVtMWdhZ1BrUQ?oc=5",
+        "source": "三立新聞",
+        "pubDate": "2026-12-04T23:25:22Z"
+      },
+      {
+        "title": "台股高股息ETF受歡迎排行榜 僅9檔「受益人、規模雙增」",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xYmlCcFI1X1lLaUJTZlVBWmtBTi1xZFI0MXJvaWhrMHo5UU85eFZjZVdUdDNnVkpPbEhYUHlzTVVoVEphaHNITXB4OUUzU0lkdVHSAVBBVV95cUxQdURZNlRjRUJWZnNFZlhEcGJCZWpSSzItMk9wWHJpUUtLbWh1eTRCaks2b3lIeUQtSUVKbFBzdlRNRzBfdTlvOWgweElUYmlPdw?oc=5",
+        "source": "ETtoday財經雲",
+        "pubDate": "2026-12-05T02:10:00Z"
+      },
+      {
+        "title": "台股擁六利多 需防四變數 短線震盪偏多",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0waUZUN2dUazFsb1VHU3hwdnpfNTNDNTVkNHF1TmE3al9CVmZSUXpCbnZXVXRLMlZONUxWNkt0TGt6Y2dSQl9DMVVKanh6ZnBWc21IcUtkSnlqUdIBX0FVX3lxTE52WVZxWnNJSFY0RE8wbWhNWGx5ejU1MGlGVU54WGRlMmp3VHBFT2tacUE0RXMwdFMwTUZKZllLbWYzTlExbkVSdEJhVk55YnNoR3kzTHhndjJueUhUMFln?oc=5",
+        "source": "經濟日報",
+        "pubDate": "2026-12-04T18:54:50Z"
+      },
+      {
+        "title": "【1204台股盤後】台積電領跌重挫1080點失守4萬1！聚焦FOMC決議與AI變數，營收創高模範生鎖定【騰輝電子-KY】、【鴻海】、【事欣科】｜豐雲學堂2026 年 12 月",
+        "link": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxQRksxMHM4ZTBGc0NRUmxqaDluMHhrbzE5cVludHJUSnliZnF4ZTJfNlJpNG1CQlVaRVdZY0pLYWxUc09rWlJIcERncXNtV0FKelVxWXg0cy1xR3JzeV9vQ3lBN0NRX2M0OXV4SWg2bFVnazJzY1dVTjhvLTUyZks0ZTVtdElrZHNJcmYzc1ROTkNCS1ZxYmtWTmhIdWo3eXYzVHJheUdJM1E5bHFVQ3lVM05WVm5yUTJEVHotVUNjdERlWXhwQnQxLUZIZUQ0MzdEc0N2SllkNlBQaEZVOHpualdON0Q1alVqTm5kSjVPM0dwU3M3YV9QaGQ5amxCQzVyLVNEV0hnYmxyS3lhZHZncUwwS0FIaE1nemRiLW1tVVJjNDByZUVYejQ2Sm54RW5oTTNMQ3dEbDVncXpSWVF0RjZHeUJHYXVxOGFMUHBzMi13bWRkX0psVm84OEQ2Qkh2VHNDeWZoNWdlTlJUWlFGNnhHdVNacGRZY1dOeWhjUmpQOS1LTk9GYkw1U29MY3pjTG4tcTVvN0VtLUFfVHdMRlZLc3dsSngxNW9FRGFGUmVrdi1XcEE2d2dqTE94RWhuT0JjRUdCMkhTNkx4TUJsTGswU09aTzBMV1djVDdRbUtXaGc2WWhMOElYb0otWkZUOHB2SlVPV25LUVYyUlVqdTRMSXRxTnduR0hxRjI2YlAzTWpwbkp2MVhNSVNZdHlvS2lPZnFpQWpxUV9oOFJWdkVPVTNOTVRyMkhfajBUazc4MFgxQUxPZ01uLXRpZ0dYQ0UtNWJUVnM5ZlFETnFLQTZiVWk0V3dGQ2JzblpqSTZ6SzJYUmVndnA4enVzSnJGdDdhaVA2LVJrMXM?oc=5",
+        "source": "永豐金證券",
+        "pubDate": "2026-12-04T10:36:00Z"
+      },
+      {
+        "title": "憂美出口管制緊箍咒 台股週五重挫 1079 點失守 4.1 萬關卡",
+        "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPZ3RybmpHY1JHQkF3OGVRRC15ZVdvbnktYnZ5cHduY1lZaHJZa183Wlc1QUVRR2xGV3d0cTlSeEwyZVU3Q1MyeTlfazhjal84SHM2cWkwYWFkdThhYmJieDd5VjZ6NkpTbnA3NUgtdWE0LWpkM240S0Zsclg3SG5jbDNKdkRBNWY5VUlTakVjSzZHQVlZTDZHbXltemJQaWVKb1lPODN3RkdSa3FoTVFqdVdfaUpFU3d2U0V0d24wMnBuLXI1eXR5YUtNY2pYU3JmY2tYQ095OXFSM0VGbzkwMHh1VzBFWlZfd2lHVGliOU43c0NuM1ViRklGeU52TmZURzNBajVLc09qQjBqcVRaZFZJXzFYOEgzRGZNTk0wX1hUeFhhUTJzS09qbWF1c1VkQ3poTFZNUjdiSVBhQlZaUk9BQk50bFFEenRZeHdqc0dFS2pGSnQxZlVsT0RyUGhnem52Zl9td3FyUUs5TlowSjhYSlhlNk45?oc=5",
+        "source": "商傳媒",
+        "pubDate": "2026-12-04T23:46:41Z"
+      },
+      {
+        "title": "權值股撐不住台股遇千點殺盤摔下4萬1！台達電衝高後翻黑、資安股亮起一排紅燈｜Yahoo財經掃描",
+        "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxQOHNqbk1paW1HWjV4TTJZejk2enU0Sld3RXRBbUtZZ2RTMnBJN2dULURFWDlvQkprS3NzOUJXcHNfQ0JjRllMQi1KMmpucmpNa042bnNzNjZWdVk5NS00bFNxa1NoU3VaZDZlNmQxeGdwYlFTRnBEZHZQb3RpWjF5Yk5nZG44NWdNeUxjeGtIY25SRjVMS3F1MWVIR1BRZzJuUWFCMk0zVVJPTmpzY1hOZHlGOEk3OEZMT3poVExQTDJwWjN6eFhydTBzMlQzelhha1pzMjB5YjhLMjlibTNHRXRmUzZNODRza3AxdFRpandEUXlsUjBDTm9BVFlOUEdEWGtNSmlyNWQ5aFBrMzVaRWFpY0ZpRVU4YmtHeW9namE3aWVua0xiZnhwYnhGRUZyUjg4WTlFcFhEOEI2OHdqVUlHUThEN2REcnRUdUxGTDdvLWlzMGlEYWtlRDZzeFk0VExBVEZCNXdmeTFpRlU0ZWhBU1pWbWN6QVV3RDRSWEdwWVdZNU1lNkZGYVRuNFo0MEtPbHhEQ2dLRzkwcU4zelBrYTFqSDdYXzZKWUNrcGdTR2xhbXhzVUJYbThSSV9OcWpmM0NzTW1rakZ6akJrUER2dHRhMGJsSTl0OGc0bFFVcTlNSk1OcHY3Ry1Ldk1MOVZJbnJnM3Etam41R2N3U0VIcTA5cTI1c3RLdFg0cnJONUdKQjFmc2hmcXNhZk43WjM4d19WeHRkY2NSUFFwamJYSm83S2VyYVZIa1hhMS1ab3cx?oc=5",
+        "source": "Yahoo股市",
+        "pubDate": "2026-12-04T09:29:54Z"
+      },
+      {
+        "title": "台股重挫散戶越跌越買！7568億資金套在4.4萬點正2人數暴增五成| 股市要聞| 股市",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpc0VxbU0tNXJhbGRNWGc3dDdUM1JEYm1MYkdXNkRrYnljR1B6SDVnUUY4SmxwR1NDbUMwZkhCM0F2XzRWMjNsMHJ2WGRqZ3ZN?oc=5",
+        "source": "UDN",
+        "pubDate": "2026-12-04T04:41:19Z"
+      },
+      {
+        "title": "台指期夜盤洗三溫暖！盤中震盪逾800點 終場小漲16點",
+        "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZndZYzZJNVIzYURFcjFvNXhZeHdaOTBMR21VS2tRVUduQ2M0T2JSRFg4THdVZUpVcE5JLXhQWTJwbkZETUhhUDMyWk81UVAwMEcxSTA5THpXSjBpWU1mUFZTSEEzTEpfQzRHam1hN3d2Tm1nUXhyT0YxTnp1eWxQa2EySllpWGJtVEZJaE9BbmlrTmtPbTJYRGxKazEwbTlxbVFXcWJoeGxYTEVsLVE1RTBfZXkwRnVhNzQ2UjJNNFFPWE03MGd3d2xuZU82TXk5X0kwVWY4RlVSRXl4aHBnSTVfUWdrLXl2M19Yc0lzaGpELWdCRS1NY29oYWFYb0NmNlNmREk2ZGtnYnZjeXVCNkl4VDJyYUZ6ZWFRSUNBbm0tTHBVOUVoZWpiVmV4ZERxN1NodDRXZWF2VW9YZWdBUzhTRGE4cV9rWEIxYTRzdFVlR1lL?oc=5",
+        "source": "Yahoo股市",
+        "pubDate": "2026-12-04T22:52:33Z"
+      },
+      {
+        "title": "台股一瀉千點退守40K！國家隊砸6.66億狂掃高股息「這兩檔」 轉身補貨00406A逾2.4萬張",
+        "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOVThmQXJOSDlnXzl4Vjh4OXA4Sk5hdDhVZzEtQndIbXE2eDNxQW93VXFRaFBUbEhxM2x5UjFOWS1YNmcwNEhLSmdFWVZiblRBVXRfQlFkT29CWFBId1pCUERIcTFiazh4aDMyemJmdG1kUldoYkthZnNvTDNkcXlnRUwzWFYyZzJtRFV5R3V6MWtqNWt0eFVQakp0Uk1hcThmTTJGTUM1Q0g2LVI1dUJZS3lUbnRlVmlxb3JtaW5CZGRLRHdsaUdOMWtkanNjS3RGN0UzaUppM0NoUzZfNEN2Tm16VWpHM2FKWklMWkpIb2tUQVI0emszQ2dac0hkbjlPNmdGbVpnVDJZSWRieG5ETnFKNW1CWDV2b2F4TlVxNlhjZ1g1cHJUTnYyX0FZOElGYUxWX0c5S3JnWk5fcmgxdzd3bHMtN2lGUUxxNnMxaWhLbjFkTHI3ag?oc=5",
+        "source": "Yahoo股市",
+        "pubDate": "2026-12-05T02:23:01Z"
+      }
+    ],
+    "us": [
+      {
+        "title": "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live)",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1JVRVB2MEtlV1hCblhmWHpkQ2tpRHdHZE5uaEVfdUZwakduaU92NmFfWTItQ1FSXzJ4NmhtZFMtWDlJT0ZLampvVUZtbXpESkI5YmVCSW01cGZsYUtNVkJPR0xXTTRpaFBSOGpHb3NQeUcyWFd2Tlp6Zll1SUtaVk9zQXFRSl9XcVJfX0NMZ0xkNFFzSE9BSVBxbTA1R3VjT3Q1NVpQcklLcE5GMGJWSnZJV2V1UEc2?oc=5",
+        "source": "Investor's Business Daily",
+        "pubDate": "2026-12-04T21:28:00Z"
+      },
+      {
+        "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+        "source": "Bloomberg.com",
+        "pubDate": "2026-12-04T21:58:39Z"
+      },
+      {
+        "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+        "source": "Reuters",
+        "pubDate": "2026-12-04T23:33:41Z"
+      },
+      {
+        "title": "NYSE Arca and Nasdaq to Launch 23-Hour Trading Sessions",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUVOaWNzMmlSTlk3aE9MbEJ2d1V1UG8zR05Zc2FQVHNOSUw1UFdNUUFpZC1RcWtOQnRrbFlQNU14MXNHRWVlUG95V04tbGFXUmRlUmFOMElnRkN3bTltUUVWM2tKdUhTZkxiZzZKM0hSekw3dTJIMUZQTDkxMFNmRl8ydWtLMEhhc0diaUVoN2RYQ3dXbmFPUUV1Tnc?oc=5",
+        "source": "Morgan Lewis",
+        "pubDate": "2026-12-04T16:18:52Z"
+      },
+      {
+        "title": "Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDdHc19Ea3EweEEwc2tyZmhXSEJqTWVCOXdPOGdTNWZ2QjgxN3hUeHY0YlVNQzcwQmNxMlFsb2UwSGNvZkNTTWNMc0hfS1d0MkNxS0w3WU0zdnJwSDVOU2tOdTZWM2VLRF9IRGR0NjhpaEpvUS1Nenl1cjZ1UkZoOGR2cDMwbVhKZWZwQUhrOU1HaURWWDFrc0g2SWtoN3NTdVVRMk9JZGRRWjJ4OWhXRnIwZzk?oc=5",
+        "source": "Nasdaq",
+        "pubDate": "2026-12-04T23:10:00Z"
+      },
+      {
+        "title": "Watch live: Stock market reacts amid labor market slowdown",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFJvSm5VTm1QSTk4dzNlbWY5R1UxWmlvd1RLbWxLdGZPaXMybXI2RnFlWHY2QWVubkJMeDJxX3BYOXV1bUNJczIwUUtjS2I5TGdyQXhoZ3h2amNiUGxZN2UxbHMzSjFxREN0OFVacHo3bnpyRkNJTFlIYzBfLWFfNXNieXVERnV4c0Jsd2pOVlJrWmVzYkVCSjhUY0YyUlRWN2c?oc=5",
+        "source": "NBC News",
+        "pubDate": "2026-12-04T14:34:12Z"
+      },
+      {
+        "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+        "source": "The Guardian",
+        "pubDate": "2026-12-04T19:14:00Z"
+      },
+      {
+        "title": "Opinion: Why has the stock market’s most famous predictor failed?",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEJ2S2hlXzM3S0RqcjRTMVZ1bGRXUTU3blRMZGg3b3J5RTFFVExHVEx0RjR0dEVVbnUzOUFxQlNmaGhNNndncG5UaG85eFUxWk14bFJYRmFvMkZ2bUVyQU5BYUNlaWx4ZGxhZUZybFZmOF8xQ3FoSE9mdWUxZndvektwaE9jdFVlcUhfU2xjTnJyLVR4MUdnakNMYzdyZw?oc=5",
+        "source": "MarketWatch",
+        "pubDate": "2026-12-04T18:35:00Z"
+      },
+      {
+        "title": "Will Stocks Rally in December, or Is a Stock Market Crash Coming? What History Says Is Most Likely.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXZpckdydWlkeU1iRkhZZ0wtMXY0TEpEMHNfUzVPX00yWTQ3eURwNjdXb0F2bnV6V3VsakRtVTdrRm1jSzFwMnJGTkZKRXNCZDFrSzdlUDlEbFducmlleGJxaEFyMEgtRDY2RHp1MklBNjlxWms0Y1A3WnhWYVJxV1ZwekFGMVQzd2xDNFRtWTRIcEpXckVBNEdVX2VwQU5J?oc=5",
+        "source": "Yahoo Finance",
+        "pubDate": "2026-12-04T21:40:02Z"
+      },
+      {
+        "title": "Stocks slip on Nvidia filing delay",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+        "source": "Reuters",
+        "pubDate": "2026-12-04T21:44:38Z"
+      },
+      {
+        "title": "Stock Insomnia: What Investors Need To Know As Big Exchanges Launch 23-Hour Trading",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjh1OFlpUC1feG8xeUdwcFlaZ0VjT18tVnZTc2Z0RVJsYTJPUnlIeUJoSG5EQ09KbFJVSWRHT09vZDV0elV0MWJBczBNaUlzN0ZEaktZeHFXeTVBeFBaNER4YUhaQ1JCV0UwU1g4S2NtbEY1cUZGN0RGbFZNRE9RWEpNZWE2Tm51cmc?oc=5",
+        "source": "Investor's Business Daily",
+        "pubDate": "2026-12-04T19:40:00Z"
+      },
+      {
+        "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+        "source": "Reuters",
+        "pubDate": "2026-12-04T21:33:24Z"
+      }
+    ]
+  },
+  "industryPe": {
+    "TW:光電業": 22.72,
+    "TW:其他": 13.1,
+    "TW:其他電子業": 18.54,
+    "TW:化學工業": 16.35,
+    "TW:半導體業": 21.95,
+    "TW:塑膠工業": 20.08,
+    "TW:居家生活": 12.61,
+    "TW:建材營造": 9.17,
+    "TW:數位雲端": 19.77,
+    "TW:文化創意業": 15.83,
+    "TW:橡膠工業": 12.54,
+    "TW:水泥工業": 24.82,
+    "TW:汽車工業": 13.18,
+    "TW:油電燃氣業": 16.67,
+    "TW:玻璃陶瓷": 38.94,
+    "TW:生技醫療業": 14.63,
+    "TW:紡織纖維": 15.35,
+    "TW:綠能環保": 13.57,
+    "TW:航運業": 9.39,
+    "TW:觀光餐旅": 13.24,
+    "TW:貿易百貨": 14.08,
+    "TW:資訊服務業": 19.06,
+    "TW:農業科技": 19.85,
+    "TW:通信網路業": 20.85,
+    "TW:造紙工業": 15.7,
+    "TW:運動休閒": 10.88,
+    "TW:金融保險業": 12.31,
+    "TW:金融業": 4.56,
+    "TW:鋼鐵工業": 12.17,
+    "TW:電器電纜": 10.47,
+    "TW:電子通路業": 9.05,
+    "TW:電子零組件業": 22.4,
+    "TW:電機機械": 20.17,
+    "TW:電腦及週邊設備業": 14.41,
+    "TW:食品工業": 15.84
+  },
+  "events": [
+    {
+      "date": "2026-12-10",
+      "title": "11 月營收公布期限（台股）"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "聖誕夜（提早收盤）（美股）"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "行憲紀念日休市（台股）"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "聖誕節休市（美股）"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "中華民國開國紀念日休市（台股）"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "元旦休市（美股）"
+    },
+    {
+      "date": "2027-03-31",
+      "title": "2026 年度財報公布期限（台股）"
+    }
+  ],
+  "status": {
+    "twse_quotes": "ok",
+    "tpex_quotes": "ok",
+    "t86": "ok",
+    "margin": "ok",
+    "revenue": "ok",
+    "eps": "ok",
+    "pe": "ok",
+    "us_quotes": "ok",
+    "index": "ok",
+    "history": "ok",
+    "fx": "ok",
+    "news": "ok"
+  }
+}
