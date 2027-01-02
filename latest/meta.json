@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "generatedAt": "2027-01-02T02:15:33Z",
+  "tw": {
+    "asOf": "2026-12-31",
+    "nextTradingDay": "2027-01-04",
+    "holidayNote": "01/01–01/03 中華民國開國紀念日連假休市",
+    "upcomingHolidays": [
+      {
+        "date": "2027-01-01",
+        "name": "中華民國開國紀念日"
+      }
+    ],
+    "index": {
+      "taiex": {
+        "date": "2026-12-31",
+        "close": 38835.27,
+        "change": -240.64,
+        "changePct": -0.62
+      },
+      "tpex": {
+        "date": "2026-12-31",
+        "close": 302.22,
+        "change": 2.26,
+        "changePct": 0.75
+      }
+    }
+  },
+  "us": {
+    "asOf": "2026-12-16",
+    "nextTradingDay": "2026-12-17",
+    "holidayNote": "",
+    "upcomingHolidays": [
+      {
+        "date": "2026-12-24",
+        "name": "聖誕夜（提早收盤）",
+        "earlyClose": true
+      },
+      {
+        "date": "2026-12-25",
+        "name": "聖誕節"
+      },
+      {
+        "date": "2027-01-01",
+        "name": "元旦"
+      }
+    ],
+    "index": {
+      "spx": {
+        "date": "2026-12-31",
+        "close": 7265.61,
+        "change": -65.83,
+        "changePct": -0.9
+      },
+      "ndx": {
+        "date": "2026-12-31",
+        "close": 27264.36,
+        "change": -290.82,
+        "changePct": -1.06
+      },
+      "sox": {
+        "date": "2026-12-31",
+        "close": 9339.92,
+        "change": -151.43,
+        "changePct": -1.6
+      }
+    }
+  },
+  "fx": {
+    "USDTWD": 33.1824,
+    "date": "2027-01-02",
+    "source": "ExchangeRate-API（open.er-api.com）"
+  },
+  "news": {
+    "tw": [
+      {
+        "title": "台股去年狂飆34%！阮慕驊點出「股民沒賺錢」3大教訓 2027年5件事必做",
+        "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNaWN5cjNXUk9XcFB2UHVoUnFXSENoYzdIaGhxaTlycjE4Z3FsWEY0Z3l3UW1CWXA1Z21lYkFKVWtrX2RRUFVLaTVnZEdnMHM4MURiNXBYTnJQOTd6dzhCSVc5TmJ2NGJhVzIzbU4wNS01V3I1TmpzWjB5dmhIQXpXMXZWU3NMczc2N0thNDhLdmlKTXFoc20yb0xaZ3N4QklqWDI3YUR1MXFPOEZ5VkNDRFBsTEtfcjhnM1NKRkx4dER1dHl6WXRYcEVvN0RjTnZSLVh4SjlGVW5ISm5YcVZhQy1tTWxxY2loYWRMTExvZl9MXzNvdE1BVC1aWWZydmw2SUZETzdTQUNza0RIWXRaRmZRSWtWVkhUV1F1Q3otX09NZ1VVak5ZMVNJNGFONXlPalRyM1RaSHZSbUtqVUw3WXR6c3B2X1A0ZndUdjROaHNQRjFQY3ZxdDktZDl6aWZObEZMZl9sYXpCTGxBbXByVVNZN3VoR1NLRWhhSFlpa0pwTnptbEd6Mmt5MA?oc=5",
+        "source": "Yahoo股市",
+        "pubDate": "2027-01-01T07:12:47Z"
+      },
+      {
+        "title": "美中關稅凍結延長至2027 年 7 月！台股半導體、AI 伺服器與設備供應鏈影響一次看｜股市話題｜豐雲學堂2026 年 12 月",
+        "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPNzdXU28yRzQzTHZzZXV2cGU0UkRQSGpTTXNodkxURXN0NWsxYmJEOWxITDhTRmhrQjdlZ05aeGhURFZYcUx5elRsTHBTTzFvOHdRWkx0RDFqMWZNdE9DN3dhUENxbXNpUUpxbFc5Y0RrQTEyQThsWE52SWRCV1B3bjZOMFBaUlRCS29ZekJaZmlqRW03QjBacW1IUk45bG5WSFI4Zk1LekJyOXdONEVXSFo1UXVVWTlIZ3dDVE9kRnREbzRsa1NlaTFWdU96UWp6cTJicEI4WHlDRDZXV1FhSWotV25aYy1XN2hhckVoUm0xQUIxajJYLWJNZ0xfVXdaTkdNR3lVT01rS1E3RWFDM0lwenFGdkdOQ0JBVkhSZ1FvNG9XUmpEczlrMXZFOTRhMmJGYi1VZjZFd3BNdzE1MGRaYWg2REJ6OVlQazZLZ3V4SXprS3lMUm9RYWV1YXlDeVo0bnM0LUE0MG9UXzJKWFFIOHN6aTBIT250cy1Oakk1S0FfUTAydXBYcVhlSUFlRHpqQVh4RFVwUjM5ZE9vWUZuclp6NEZBQzVTYk4wN2ZHUXNTbjlQYlhvYmRaUVJGdEpob0dFUzFMZGV6bV9LdzhNRzN4dHJCWWZyM0x6X21NLVdJMEhDNlFiRGcwWWltdkQ2Rkh1SVVFbjdDVTItX0pQUktFbmNCVS1Fb3k4eG82T3JpTTVrMFg2dC03cGhYWWlNdTR5X3c?oc=5",
+        "source": "永豐金證券",
+        "pubDate": "2027-01-01T09:18:19Z"
+      },
+      {
+        "title": "台股市值變大、匯市沒變寬經濟學家揭台灣穩匯與順差課題| 產經",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44Qnh5T2VzZDJBTHNxZm53R0pfSDV5QURrWUx2aVpseUJYdVFiamhJS2V3MEhhX2ZxMjZkYmhLMkthTWl2RUQzVGV0dHVET0RuUmRtTVVrRVJtcEJPMFE?oc=5",
+        "source": "中央社 CNA",
+        "pubDate": "2027-01-02T01:02:00Z"
+      },
+      {
+        "title": "外資淨空單增加就是看空台股？期交所董座破除迷思還得看這2大關鍵- 證券",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GN1lJcXFVVWZHYzhPakFxMWEzQ2xnZTJJanY5Slp1UFJRWnVHeXV2T01TRU5HVWtOMm9aaWtpVE5lV2VscGlBVmhOOEdlWk0tUkFXVUozSkpzZDFHSV9v?oc=5",
+        "source": "工商時報",
+        "pubDate": "2027-01-01T23:17:00Z"
+      },
+      {
+        "title": "點靈：2027台股資金悄悄流出 3族群逆勢搬家",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vTkQ1a25yejRCV1FWY3ZPVzlaUkw5OXpqanVrdDd4dVJWc3ZfcEtfV1NGQThXZnVFUXlPNHhYSXF2T3Rad0VONTRYZw?oc=5",
+        "source": "三立新聞",
+        "pubDate": "2027-01-01T23:03:36Z"
+      },
+      {
+        "title": "【台股盤後】台股下跌240點 收在38835點 季線重挫9104點、全年大漲9871點",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54OHJJS0JWTmNNWVdPRUt0c0FoalpEMEE4SGtyU2hTQm5RTW1pcjlIcThpZ09DNzhIR2gtLXdqemsyd0Q3ZDJyb3lSUUFKQ3ZvX3BBRzV2ZXczZEhLeThrTw?oc=5",
+        "source": "非凡新聞台",
+        "pubDate": "2027-01-01T22:19:23Z"
+      },
+      {
+        "title": "【台股震撼教育2-2】2027再坐大怒神？AI股還能怎麼買公股投顧董座這樣看| 財經焦點",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2X0JBZFZHSmtjVk16SjVkZXYyRUphU1VTeDktQUQ0U2NOc1Nsd1gweW83X1Z2ZnkxdU5ZMUxzSjFDZFNGbUZWdlRJZTA2SGp2U1czbmtkalE3YlZC?oc=5",
+        "source": "太報 TaiSounds",
+        "pubDate": "2027-01-01T23:10:00Z"
+      },
+      {
+        "title": "2026 台股年終復盤：全年含息大賺 +42.42%，但我今年新買的其實是虧的",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tVVZya3NlTTk5bUJncVlOeXctcENJVm50cFJwZXRzZjZ4RHNIb1lianU4enBYcWlISXgxQll2cHdOQXVaYXRHUUc4ZkhBMjFyVzFCdFJPMnZjVUE5Y0HSAWNBVV95cUxNN3dVUGZTZzMzellRWWpOVTE3NmhPeUtYZWpwQThpdjJkVDNfWWlxdzJtTlJNTGMwLUUwUlJYZGFKOGRjSUt3X2RLc05UeG05RWozYk1zeGs2bmVJSWpNRzZfVTQ?oc=5",
+        "source": "vocus",
+        "pubDate": "2027-01-02T01:01:00Z"
+      },
+      {
+        "title": "2027台股新局3／AI股慘跌5、6成！投顧老將教換股自救 4大指標汰弱留強",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mS3BjWDNNUFdub1Rob1lqWXRSX3BmRWhOYTJRelNXaGt4UXZZb0VNYkxyc19HeW5EdFlNb2VPemxubWJIZVdNTktYaW1jREthVm41MVh2dnRVa1hCbTB6MUJn?oc=5",
+        "source": "鏡新聞",
+        "pubDate": "2027-01-01T21:40:10Z"
+      },
+      {
+        "title": "台股2027開盤不妙？台指期夜盤重摔 網看下週走勢好兩極",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42YnpzQWZpQ2VWLW9TU2dXQU9QT1E2NkQ4a2l0TEV0UVBsTkZGNDQyc3VZcGwwRnR5OUh4OEdwWWZ5N3p6TFh4U2RSVE9sZGh4QXpSd3c5TzY5RXVjb3JB0gFkQVVfeXFMUGMxeFpJYXVBN2hVcXVGWWJSNldkREpPaXVhWmJ1UGhjelh5dzRfeWlFVC1FZlE4Q0lTeUplZm1fZjQ3aHExMm1fOVktZ0k2WEZGZGJrMWpLSGlWTW03cE1wMG8tNQ?oc=5",
+        "source": "自由財經",
+        "pubDate": "2027-01-01T04:50:47Z"
+      },
+      {
+        "title": "2026台股每戶帳面賺222萬？葉育碩從高點試算揭驚人數據：全民大賺變全民套牢",
+        "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNal91M0xvZGRueXVXd0pTaURWMzNMSmlRempZYjViVWk4OUdrdmpiWDN5VzVWQ1hfMFh0azZqT1VIQ1NhcU8zUWlMTGNyWHJCVGFKaUhqNGoxSGVsNlo5NTZVaUZ4QWNlbUd3cGc1UU5NaFlxRmhDZnJzMjJRd3pHNUNfVUJUcHpMTTJqNGpjTkg4a2dqQ01Ha0Jyd2FFUGgtcFJmMUo0akkwMVM3a2Z3RFhQNWJoNlhLb2M3SUp5Xy1ybUhQN2RQQ05KN0tXV2xGWjFGSnlkSHlVaVlTQmtEVnJWcFl1a0YtS0xsM3k0TTlibENJRDJJSFNUQWxsM2tpc3NLOVg0d3FHNlhSeTlQYmNtVXB2TWpKdWZNWXZYd09hVFBLeWJtUzl0eE1JY1JrUUs0Wmx5UlQzRHhnREJRXzRDX0hWLWR3T0c3N0lKU0ZhbGJLWExXT25kTVFOWHJrR2tFYy1IZG5BMG5faWdEZkN3X1VSeXdtNnBlU21FSjBvOS0zd2Y4d3FoRnR0cllKNWNIR1FfVmZzdHpYM0lfX3JMV095bmtKNVk2b05wLThBNFVrNlpSaXZSV0VSdjQ2WWI5YWg0c3hwVUNuNHVv?oc=5",
+        "source": "Yahoo股市",
+        "pubDate": "2027-01-01T09:05:00Z"
+      },
+      {
+        "title": "輝達財報遲交拖累費半、台股劇烈震盪逾644點！明日靜待FOMC決議，營收創高模範生鎖定 盟立 健鼎 松瑞藥",
+        "link": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNOUFEaUg4U1RiNG9HaS1ZaktrejdraGlqLXNPbmVBbVdPb2dEV2VVbXRHdHRTOHZRbFVhdGl6cEUxWGYtTmFKcWktbWNYaVJfMEdxdjV2Z0E5N2YtVFpCb0F6ckhfLUUwaGlTYnpkcmJyMWFDLWhoZng3ZkNPM25LYVg4WFlCbWhXbXRIejIyQUcxU095elY3WUUwRVE1dmRFbGRwX2pfQWtFb1Bfbms4Qkp6eEM3UkN6N3VQSEQ5UWowVUR2TGRIMUNTbHhDNlRFTFhreVBMWGxBMmRzZERqMy1aUUlWWG5BVFdPRWNWSUMwSDU5blA2UDJOdnRoQ25fV1I3U0MzazVIYjFuVEUtUnFuTFZLT1dsUEVTc1R2blp6czk2bTFueV9Sbk9fMTRVbWJ2c2NaeVBPcTdFVnFhNDBrS3BtMWphc2FkSzdxTFlGZmVHZ1Mwdnc5RjBwdElldlhSMzRqOXRPRVZaMWhSSDRsWVRHLXVJSUZfY3I2WEF3SkFyVnB6R2M4dlVMTlp6dE53NXk5MkVvS3gtckt1elNncHhJTXl6NG5xdDhQUHRHX1VMSDBoMURsRUVheEZxd0d0NWlfWG1WOURIV2FsU0kxVEpZMHZaS1FCTlo3U011ZEIyMnlBVVlUU29rZWxvUXdkbEl2RXQ2QW1qd3JPRXBXNFBISE5XdDZnaVNodTBabjFBRXVmaXVDNGM4eXMtTXZQUkZHZmwtcUVrR2ltYWVNWVl2YW1CMm9xWWMwM01uQkdtVHRZU3hoWW0yTzZaY01sdlhYRWRkLUFhOVBqSE1hWWViV25ESlFmMFBxcjFjMlNjYTZRTmRLQ2tXTTB3?oc=5",
+        "source": "永豐金證券",
+        "pubDate": "2027-01-01T09:36:54Z"
+      }
+    ],
+    "us": [
+      {
+        "title": "10 Stock Market Predictions for 2027",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83LUpYUmVBekxBSjVLZEFkcmpHejhsSG1iaG1zb3hYZnlYclZsN1pnTTh2RUtVTWp0QmVkTjdPUDZKMUlwLXJVS0NkQjhmVTFyQVRQS0FUdnNQZFIyWlFNQzdrdGFONFVjLTJnc2hsekw5Zw?oc=5",
+        "source": "Nasdaq",
+        "pubDate": "2027-01-01T11:51:00Z"
+      },
+      {
+        "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXNYMlZrcndqUFJVLWdsM1RkNGJobWZkMVRBb182aDlGaTgyLTZ1SnNzT016OC1PQldCQTlzQkhIZGpGMHhPWWtCc1FJM1NmMzFTTzZZTDQ1a1JsNGg4dFlZcWpiSHVUQ3RYcGI2U3BqekNrejBTXzhiamQ1ZVV1ZGlYS0dTWGFuN2hDc2FfcnRyVlc1dTExZFpGM2xRTXFa?oc=5",
+        "source": "Yahoo Finance",
+        "pubDate": "2027-01-01T13:40:02Z"
+      },
+      {
+        "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
+        "source": "AgroLatam",
+        "pubDate": "2027-01-01T16:45:38Z"
+      },
+      {
+        "title": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5",
+        "source": "Investor's Business Daily",
+        "pubDate": "2027-01-02T00:43:00Z"
+      },
+      {
+        "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
+        "source": "Barron's",
+        "pubDate": "2027-01-02T00:38:00Z"
+      },
+      {
+        "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGROSE5zb2dEWTJvd2hsSkxJMUM2Z0dRRkdvSkR2OUtVemU1bmlyMHVNOWxGcVZGSkxCUzVFMGl3NE9HX0dJTXVPanNZaVA5eDZIaVoxOXIyTFlXMm5WdU53MGRaTV9RV1d1d05Jck5JQk4tVDBQOVFJWHBhY1JZR1B3WTd3Y1Uya0pHSjRYNDAzNTNybUstbGljM0tOc29CQldMNW1JNzV1am1LQ3BJMGVBd1F2UW02YjNzMXd3cjhlbDY2MlQ3alVHLThaSXl5UlJVazRFT0I4elY4R0pwQWZBWGNWSWp6YzFNSC1kZnF1MmJn?oc=5",
+        "source": "The Motley Fool",
+        "pubDate": "2027-01-01T22:18:01Z"
+      },
+      {
+        "title": "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcWFuS0hCYUdOZXQ0YU82cWRtV3puaFU5dlBQY09pLWZaWmc3WF80SFVDX0o5eFhYdkI5UmhnTDQ5Q1Z6SVNyYVoxMURILW1jNElaT0hOSERLSENvbUVzNWlkZHFSQS1kTklyRnY5NGVqRUNlUWl4Um00cTR6aFZ5V3BROHdkZVdRTEFBaXB2Z3FFUjNqT05HZTNFQjJ4WFZnbjIyYnF5NnZGSlhVSzhPMGJGOVNzdF82WURFaExMd1JWdXRFMmZ3?oc=5",
+        "source": "Stocktwits",
+        "pubDate": "2027-01-01T13:31:52Z"
+      },
+      {
+        "title": "Why Americans Missed Out on The European Stock Market Rally in 2026",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Yc21HUzZVd3dTTGVkeFBSNURwRDYwdE0tMHhHQ21KVGdRY0RORXpUeV9oY2tCMFZRNEpOQ3pQcjMyVk1ZM3hGR1lUOHRIMnA0STR3TzlUWExnVEFrY0NpZ1hJblYwU25FNnQzZjExTXFSdF9I?oc=5",
+        "source": "BeInCrypto",
+        "pubDate": "2027-01-01T19:08:51Z"
+      },
+      {
+        "title": "Stock market today - S&P 500, sectors and top movers",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82eElTa2gtTFFUSXE0YjJ2QTBsZjFUWDZGbVRNVjZoMjZBQ3BUX3Bud3N1Q2F2bWs1cE01ay1ZVzN2SWRaMXhtT2xsLWhLR2lnazBpbE1hZ0w?oc=5",
+        "source": "Quantisnow",
+        "pubDate": "2027-01-01T10:50:32Z"
+      },
+      {
+        "title": "DFW's best — and worst — stock market performances of 2026 revealed",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZXRtSWpkWXZzUnZpMUFQU1NGWkpORmo1Q19jMllTeFJNeU0zOU16cFF5aW80TmV4UXRwaW80R0lEQVl6Q2dWbUNFZVgxVHlCa24zcnhjbXZYd2c0YUxhamNsTXpla2l5emhrRURsVE0tVHpSZngxOUF0MXBaQzBsV2hFaFVNOEZUbURTZmRXbXpxVGNQbEs0N0VlY2ViYmxfXzd6eHpObkRxZk5ydGUwQ2Exb2s5RU1oREY0VDF1WDd5Q014NVgwS0hhUTU0X0JVdXBlS3pFd3AxRVQ2M3l4Qg?oc=5",
+        "source": "WFAA",
+        "pubDate": "2027-01-01T16:41:21Z"
+      },
+      {
+        "title": "U.S. markets are closed Jan. 1, but these exchanges are open",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGFKZzNsMjNWQVhSWTVPU3dwVmcza1JaU2l4dUZxdVhCaWFTWW40TFh3VE95RGZoYzMybThReXBjX29hX1daU3dFNFg2YlVIWVZheFg3ZWhvWDlxV2pNLXF5cE84S2l5em83VjF2dXJQd2J2d0VRMFdXcUZ0RjNIem1RQUQtbnV2aVF5R3hncU4wUDJBRXJLbFpicGlVcDItQnc?oc=5",
+        "source": "Naples Daily News",
+        "pubDate": "2027-01-01T11:04:00Z"
+      },
+      {
+        "title": "Stock Market Week Ahead: Putting Some Early Spin On 2027",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzFfdmkwXy1yWWl5VjhaSy1iWTE5SWk3cDRUUy1rUVRrRnJmaUptYjNFeEhOTmgtd2t5ZDFJa19BbS03Rjc1cXZtbm9tNVhDWW9QbUNacThhOGljUnZLTG50amlGUUszWllSaEgxM1JjZmZGZk81T2VyTUN2TUZrV0JDOVRHMHlhZXRDNVRWaW80Z21ZVTBncGMta3hvTm5FMXd4MDdHNUtONE9fM0RQTmRIZw?oc=5",
+        "source": "Investor's Business Daily",
+        "pubDate": "2027-01-01T18:12:00Z"
+      }
+    ]
+  },
+  "industryPe": {
+    "TW:光電業": 20.6,
+    "TW:其他": 12.7,
+    "TW:其他電子業": 19.44,
+    "TW:化學工業": 15.61,
+    "TW:半導體業": 20.6,
+    "TW:塑膠工業": 17.73,
+    "TW:居家生活": 13.34,
+    "TW:建材營造": 9.16,
+    "TW:數位雲端": 23.26,
+    "TW:文化創意業": 16.18,
+    "TW:橡膠工業": 12.66,
+    "TW:水泥工業": 26.52,
+    "TW:汽車工業": 13.26,
+    "TW:油電燃氣業": 16.79,
+    "TW:玻璃陶瓷": 30.35,
+    "TW:生技醫療業": 14.99,
+    "TW:紡織纖維": 15.64,
+    "TW:綠能環保": 13.7,
+    "TW:航運業": 9.92,
+    "TW:觀光餐旅": 12.79,
+    "TW:貿易百貨": 14.2,
+    "TW:資訊服務業": 22.1,
+    "TW:農業科技": 19.43,
+    "TW:通信網路業": 24.32,
+    "TW:造紙工業": 15.55,
+    "TW:運動休閒": 11.49,
+    "TW:金融保險業": 11.24,
+    "TW:金融業": 4.33,
+    "TW:鋼鐵工業": 12.25,
+    "TW:電器電纜": 11.17,
+    "TW:電子通路業": 9.07,
+    "TW:電子零組件業": 19.65,
+    "TW:電機機械": 21.44,
+    "TW:電腦及週邊設備業": 15.15,
+    "TW:食品工業": 16.32
+  },
+  "events": [
+    {
+      "date": "2027-01-10",
+      "title": "12 月營收公布期限（台股）"
+    },
+    {
+      "date": "2027-03-31",
+      "title": "2026 年度財報公布期限（台股）"
+    }
+  ],
+  "status": {
+    "twse_quotes": "ok",
+    "tpex_quotes": "ok",
+    "t86": "ok",
+    "margin": "ok",
+    "revenue": "ok",
+    "eps": "ok",
+    "pe": "ok",
+    "us_quotes": "stale",
+    "index": "stale",
+    "history": "ok",
+    "fx": "ok",
+    "news": "ok"
+  }
+}
